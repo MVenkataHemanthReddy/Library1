@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+            padding:20px;
+        }
+
+        h1{
+            text-align:center;
+        }
+
+        .container{
+            background:white;
+            padding:20px;
+            width:400px;
+            margin:auto;
+            border-radius:10px;
+        }
+
+        input{
+            width:100%;
+            padding:8px;
+            margin:5px 0;
+        }
+
+        button{
+            padding:8px 12px;
+            margin:5px;
+            border:none;
+            color:white;
+            cursor:pointer;
+        }
+
+        .add{
+            background:green;
+        }
+
+        .edit{
+            background:orange;
+        }
+
+        .delete{
+            background:red;
+        }
+
+        table{
+            width:100%;
+            margin-top:20px;
+            border-collapse:collapse;
+        }
+
+        th,td{
+            border:1px solid black;
+            padding:8px;
+            text-align:center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Library Management</h1>
+
+    <div class="container">
+
+        <input type="text" placeholder="Book ID">
+        <input type="text" placeholder="Book Name">
+        <input type="text" placeholder="Author Name">
+
+        <button class="add">Add</button>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Book</th>
+                <th>Author</th>
+                <th>Action</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Python</td>
+                <td>Guido</td>
+                <td>
+                    <button class="edit">Edit</button>
+                    <button class="delete">Delete</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>HTML</td>
+                <td>John</td>
+                <td>
+                    <button class="edit">Edit</button>
+                    <button class="delete">Delete</button>
+                </td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>
